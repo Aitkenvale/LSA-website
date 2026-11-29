@@ -34,7 +34,8 @@ hireIntro: Our Community Centre is available for hire for meetings, classes,
   us your details and we will be in touch to confirm your booking.
 hirePolicyUrl: /files/Baha'i Centre Policy-6.pdf
 hireRates:
-  - $30 per hour
-  - $150 per day
+  - $30 per hour ($75 /h)
+  - $150 per day ($350 /d)
   - "Deposit: $100"
+  - "Cleaning: $150 (if required)"
 ---
