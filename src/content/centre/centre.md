@@ -36,6 +36,6 @@ hirePolicyUrl: /files/Baha'i Centre Policy-6.pdf
 hireRates:
   - $30 per hour ($75 /h)
   - $150 per day ($350 /d)
-  - "Deposit: $100"
+  - "Deposit: $100 ($200)"
   - "Cleaning: $150 (if required)"
 ---
