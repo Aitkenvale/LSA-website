@@ -119,7 +119,9 @@ that was already right is also worth doing — it simply changes *approximate* t
 
 ## Changing hire rates or the booking email
 
-- Rates: **Community Centre → Hire rates** (one rate per line).
+- Rates: **Community Centre → Hire rates - community, non-profit and small business**
+  and **Hire rates - commercial and established businesses** (one rate per line in each).
+  Each list appears on the page under its own heading; leave the commercial list empty to hide it.
 - Where applications are sent: **Site settings → Booking officer email**.
 
 ## Things that happen automatically

@@ -9,6 +9,12 @@ import HireForm from '../components/HireForm.astro';
 const entry = await getEntry('centre', 'centre');
 if (!entry) throw new Error('Missing page content: src/content/centre/centre.md');
 const centre = entry.data;
+
+// The two hire-rate scales, each with its own heading; an empty list is skipped
+const rateScales = [
+  { heading: 'Hire rates for community, non-profit and small business', rates: centre.hireRates },
+  { heading: 'Hire rates for commercial and established businesses', rates: centre.hireRatesCommercial },
+].filter((scale) => scale.rates.length > 0);
 ---
 
 <Base
@@ -38,17 +44,21 @@ const centre = entry.data;
         <div class="space-y-8">
           <AvailabilityCalendar />
           {
-            centre.hireRates.length > 0 && (
+            rateScales.length > 0 && (
               <div class="rounded-2xl bg-teal-900 p-5 text-white shadow-lg shadow-teal-900/10 sm:p-6">
-                <h3 class="font-display text-xl font-semibold">Hire rates (community / commercial)</h3>
-                <ul class="mt-4 space-y-2">
-                  {centre.hireRates.map((rate) => (
-                    <li class="flex items-center gap-3 text-teal-100">
-                      <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" aria-hidden="true" />
-                      {rate}
-                    </li>
-                  ))}
-                </ul>
+                {rateScales.map((scale, i) => (
+                  <div class={i > 0 ? 'mt-7 border-t border-teal-700/60 pt-6' : ''}>
+                    <h3 class="font-display text-xl font-semibold">{scale.heading}</h3>
+                    <ul class="mt-4 space-y-2">
+                      {scale.rates.map((rate) => (
+                        <li class="flex items-center gap-3 text-teal-100">
+                          <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-500" aria-hidden="true" />
+                          {rate}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             )
           }

@@ -266,8 +266,13 @@ content:
           media: documents
           extensions: [pdf]
       - name: hireRates
-        label: Hire rates
-        description: One rate per line, e.g. "$30 per hour". Shown under the availability calendar.
+        label: Hire rates - community, non-profit and small business
+        description: One rate per line, e.g. "$30 per hour". Shown under the availability calendar, under its own heading.
+        type: string
+        list: true
+      - name: hireRatesCommercial
+        label: Hire rates - commercial and established businesses
+        description: One rate per line, e.g. "$75 per hour". Shown under the community rates, under its own heading. Leave empty to hide this scale.
         type: string
         list: true
 
