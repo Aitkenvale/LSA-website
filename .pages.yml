@@ -288,7 +288,7 @@ content:
         type: text
       - name: hireRatesCommercial
         label: Second rate scale - rates
-        description: One rate per line, e.g. "Hourly hire: $75". Shown under the first scale. Leave empty to hide this scale, its heading and its sentence.
+        description: One rate per line, e.g. "Hourly hire: $70". Shown under the first scale. Leave empty to hide this scale, its heading and its sentence.
         type: string
         list: true
 

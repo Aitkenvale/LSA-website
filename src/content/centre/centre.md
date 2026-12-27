@@ -45,8 +45,8 @@ hireRatesCommercialHeading: Corporate & Commercial Hire
 hireRatesCommercialDescription: Corporate organisations, commercial companies,
   government agencies and larger businesses.
 hireRatesCommercial:
-  - "Hourly hire: $75"
-  - "Half-day hire (4 hours): $225"
+  - "Hourly hire: $70"
+  - "Half-day hire (4 hours): $210"
   - "Full-day hire: $350"
   - "Refundable deposit: $150"
 ---
