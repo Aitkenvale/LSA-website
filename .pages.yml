@@ -265,14 +265,22 @@ content:
         options:
           media: documents
           extensions: [pdf]
+      - name: hireRatesHeading
+        label: First rate scale - heading
+        description: The heading above the first list of rates, e.g. "Hire rates for community, non-profit and small businesses".
+        type: string
       - name: hireRates
-        label: Hire rates - community, non-profit and small business
-        description: One rate per line, e.g. "$30 per hour". Shown under the availability calendar, under its own heading.
+        label: First rate scale - rates
+        description: One rate per line, e.g. "$30 per hour". Shown under the availability calendar.
         type: string
         list: true
+      - name: hireRatesCommercialHeading
+        label: Second rate scale - heading
+        description: The heading above the second list of rates, e.g. "Hire rates for commercial and established businesses".
+        type: string
       - name: hireRatesCommercial
-        label: Hire rates - commercial and established businesses
-        description: One rate per line, e.g. "$75 per hour". Shown under the community rates, under its own heading. Leave empty to hide this scale.
+        label: Second rate scale - rates
+        description: One rate per line, e.g. "$75 per hour". Shown under the first scale. Leave empty to hide this scale and its heading.
         type: string
         list: true
 

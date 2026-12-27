@@ -105,7 +105,9 @@ const centre = defineCollection({
       // Link target for "Please read our Centre Hire Policy" on the hire form
       hirePolicyUrl: z.string().default(''),
       // Two rate scales, each shown under its own heading on the page
+      hireRatesHeading: z.string().default('Hire rates'),
       hireRates: z.array(z.string()).default([]),
+      hireRatesCommercialHeading: z.string().default(''),
       hireRatesCommercial: z.array(z.string()).default([]),
     }),
 });
