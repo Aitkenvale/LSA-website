@@ -33,16 +33,20 @@ hireIntro: Our Community Centre is available for hire for meetings, classes,
   workshops and celebrations. Check the availability calendar below, then send
   us your details and we will be in touch to confirm your booking.
 hirePolicyUrl: /files/Baha'i Centre Policy-6.pdf
-hireRatesHeading: Community, non-profit & small businesses
+hireRatesHeading: Community & Small Business Hire
+hireRatesDescription: Community groups, not-for-profit organisations,
+  independent practitioners and small businesses.
 hireRates:
-  - $30 per hour
-  - $150 per day
-  - "Deposit: $100"
-  - "Cleaning: $150 (if required)"
-hireRatesCommercialHeading: Commercial & established businesses
+  - "Hourly hire: $30"
+  - "Half-day hire (4 hours): $90"
+  - "Full-day hire: $150"
+  - "Refundable deposit: $150"
+hireRatesCommercialHeading: Corporate & Commercial Hire
+hireRatesCommercialDescription: Corporate organisations, commercial companies,
+  government agencies and larger businesses.
 hireRatesCommercial:
-  - $75 per hour
-  - $350 per day
-  - "Deposit: $200"
-  - "Cleaning: $150 (if required)"
+  - "Hourly hire: $75"
+  - "Half-day hire (4 hours): $225"
+  - "Full-day hire: $350"
+  - "Refundable deposit: $150"
 ---

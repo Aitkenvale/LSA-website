@@ -120,8 +120,9 @@ that was already right is also worth doing — it simply changes *approximate* t
 ## Changing hire rates or the booking email
 
 - Rates: **Community Centre → First rate scale** and **Second rate scale**, each with its
-  own heading and its own list of rates (one rate per line). The headings are yours to
-  word; leave the second list empty to hide that scale and its heading.
+  own heading, a sentence saying who the scale is for, and its own list of rates (one rate
+  per line). The wording is yours; leave the second list of rates empty to hide that scale
+  altogether.
 - Where applications are sent: **Site settings → Booking officer email**.
 
 ## Things that happen automatically

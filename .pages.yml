@@ -267,20 +267,28 @@ content:
           extensions: [pdf]
       - name: hireRatesHeading
         label: First rate scale - heading
-        description: The heading above the first list of rates, e.g. "Community, non-profit & small businesses". Keep it under about 40 characters or it wraps to two lines.
+        description: The heading above the first list of rates, e.g. "Community & Small Business Hire". Keep it under about 40 characters or it wraps to two lines.
         type: string
+      - name: hireRatesDescription
+        label: First rate scale - who it is for
+        description: One sentence under the heading saying who this scale covers, e.g. "Community groups, not-for-profit organisations, independent practitioners and small businesses."
+        type: text
       - name: hireRates
         label: First rate scale - rates
-        description: One rate per line, e.g. "$30 per hour". Shown under the availability calendar.
+        description: One rate per line, e.g. "Hourly hire: $30". Shown under the availability calendar.
         type: string
         list: true
       - name: hireRatesCommercialHeading
         label: Second rate scale - heading
-        description: The heading above the second list of rates, e.g. "Commercial & established businesses". Keep it under about 40 characters or it wraps to two lines.
+        description: The heading above the second list of rates, e.g. "Corporate & Commercial Hire". Keep it under about 40 characters or it wraps to two lines.
         type: string
+      - name: hireRatesCommercialDescription
+        label: Second rate scale - who it is for
+        description: One sentence under the heading saying who this scale covers, e.g. "Corporate organisations, commercial companies, government agencies and larger businesses."
+        type: text
       - name: hireRatesCommercial
         label: Second rate scale - rates
-        description: One rate per line, e.g. "$75 per hour". Shown under the first scale. Leave empty to hide this scale and its heading.
+        description: One rate per line, e.g. "Hourly hire: $75". Shown under the first scale. Leave empty to hide this scale, its heading and its sentence.
         type: string
         list: true
 

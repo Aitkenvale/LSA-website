@@ -10,10 +10,18 @@ const entry = await getEntry('centre', 'centre');
 if (!entry) throw new Error('Missing page content: src/content/centre/centre.md');
 const centre = entry.data;
 
-// The two hire-rate scales, each with its own heading; an empty list is skipped
+// The two hire-rate scales, each with its own heading and blurb; an empty list is skipped
 const rateScales = [
-  { heading: centre.hireRatesHeading, rates: centre.hireRates },
-  { heading: centre.hireRatesCommercialHeading, rates: centre.hireRatesCommercial },
+  {
+    heading: centre.hireRatesHeading,
+    description: centre.hireRatesDescription,
+    rates: centre.hireRates,
+  },
+  {
+    heading: centre.hireRatesCommercialHeading,
+    description: centre.hireRatesCommercialDescription,
+    rates: centre.hireRatesCommercial,
+  },
 ].filter((scale) => scale.rates.length > 0);
 ---
 
@@ -48,7 +56,8 @@ const rateScales = [
               <div class="rounded-2xl bg-teal-900 p-5 text-white shadow-lg shadow-teal-900/10 sm:p-6">
                 {rateScales.map((scale, i) => (
                   <div class={i > 0 ? 'mt-7 border-t border-teal-700/60 pt-6' : ''}>
-                    {scale.heading && <h3 class="font-display text-xl font-semibold">{scale.heading}</h3>}
+                    {scale.heading && <h3 class="font-display text-xl font-semibold text-balance">{scale.heading}</h3>}
+                    {scale.description && <p class="mt-2 text-sm text-teal-200">{scale.description}</p>}
                     <ul class="mt-4 space-y-2">
                       {scale.rates.map((rate) => (
                         <li class="flex items-center gap-3 text-teal-100">
