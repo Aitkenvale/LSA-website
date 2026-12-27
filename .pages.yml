@@ -267,7 +267,7 @@ content:
           extensions: [pdf]
       - name: hireRatesHeading
         label: First rate scale - heading
-        description: The heading above the first list of rates, e.g. "Hire rates for community, non-profit and small businesses".
+        description: The heading above the first list of rates, e.g. "Community, non-profit & small businesses". Keep it under about 40 characters or it wraps to two lines.
         type: string
       - name: hireRates
         label: First rate scale - rates
@@ -276,7 +276,7 @@ content:
         list: true
       - name: hireRatesCommercialHeading
         label: Second rate scale - heading
-        description: The heading above the second list of rates, e.g. "Hire rates for commercial and established businesses".
+        description: The heading above the second list of rates, e.g. "Commercial & established businesses". Keep it under about 40 characters or it wraps to two lines.
         type: string
       - name: hireRatesCommercial
         label: Second rate scale - rates
