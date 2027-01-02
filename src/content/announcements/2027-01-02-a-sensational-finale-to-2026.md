@@ -1,6 +1,6 @@
 ---
 title: A Sensational Finale to 2026
-date: 2027-01-02
+date: 2026-12-11
 expires: 2027-04-02
 image: >-
   ../../assets/uploads/Youth at Townsville Intensive capacity Builing
